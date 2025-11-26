@@ -1,1 +1,1 @@
-import "./array";
+import "./function";
