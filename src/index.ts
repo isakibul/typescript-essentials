@@ -1,1 +1,1 @@
-import "./function";
+// import "./function";
