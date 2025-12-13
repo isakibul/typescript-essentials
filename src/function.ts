@@ -12,10 +12,10 @@
  * @param b
  * @returns - sum of a and b
  */
-function add(a: number, b: number): number {
+function addNums(a: number, b: number): number {
   return a + b;
 }
-console.log(add(1, 3));
+console.log(addNums(1, 3));
 
 function greet(name: string, msg: string = "Welcome!", ...rest: string[]) {
   console.log(`Hello ${name}! ${msg}`);
